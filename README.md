@@ -6,7 +6,7 @@
 Microsoft Certified: Azure Solutions Architect Expert and DevOps Engineer Expert.
 AWS Certified Solutions Architect – Associate.
 
-Currently leading infrastructure, CI/CD, reliability, and cost for a US healthcare platform at Aezion.
+Currently leading infrastructure, CI/CD, reliability, and cost for a healthcare platform.
 Before that, 14 years at PennyWise Solutions on 10+ enterprise platforms.
 
 ---
@@ -29,7 +29,7 @@ PowerShell for 15 years. Python with boto3 and the Azure SDK for cloud automatio
 |---|---|---|
 | **[guardianmesh-platform](https://github.com/vijayraavi/guardianmesh-platform)** | Agentic DevOps platform on Azure and GitHub: AKS, Bicep stacks, OIDC, dual CI/CD, OpenTelemetry. | Flagship public platform. Personal / book work, not a client estate. |
 | **[pulse-kit](https://github.com/vijayraavi/pulse-kit)** | FastAPI checklist API in one container, aimed at Azure Container Apps. | Learning project from 15 Days of Agentic DevOps. |
-| **[az-401-agentic-devops-study](https://github.com/vijayraavi/az-401-agentic-devops-study)** | Study notes for Exam AZ-401, Agentic DevOps. | Learning in public. Not a production system. |
+
 
 
 [LinkedIn](https://www.linkedin.com/in/vijay-raavi/) · [Credly](https://www.credly.com/users/vijay-raavi) · [raavi.vijay@outlook.com](mailto:raavi.vijay@outlook.com)
